@@ -1,0 +1,25 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    background: -moz-linear-gradient();
+    font-family: Arial, Helvetica, sans-serif;
+}
+.b
+{
+    width: 420px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+   
+}
+.c
+{
+    width: 420px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    position: relative;
+    left: 300px;
+}
+  

@@ -1,0 +1,46 @@
+body {
+            background-image: url(img1.jpg);
+            background-size: cover;
+           
+        }
+
+        h1 {
+            font-size: 65px;
+            position: absolute;
+            top: 200px;
+            left: 120px;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 8px;
+            font-weight: bold;
+            
+        }
+
+        p {
+            position: absolute;
+            top: 280px;
+            left: 80px;
+            letter-spacing: 2px;
+        }
+
+        button {
+            position: absolute;
+            top: 390px;
+            left: 500px;
+            right: 500px;
+            letter-spacing: 4px;
+
+        }
+
+        h6 {
+            position: absolute;
+            top: 450px;
+            left: 530px;
+            right: 500px;
+            letter-spacing: 4px;
+        }
+.btn-group
+{
+    position: absolute;
+    bottom:390px;
+    right:500px;
+}
